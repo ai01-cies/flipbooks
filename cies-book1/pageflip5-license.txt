@@ -1,0 +1,20 @@
+Pageflip5 PDF Converter (desktop edition)
+=========================================
+
+This program is an adapted work based on Pageflip5 and the Pageflip5
+PDF Converter by Abel Vincze:
+https://github.com/AbelVincze/Pageflip5Free
+
+Original work licensed under Creative Commons
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Modifications: rewritten as a Python desktop application (Tkinter +
+PyMuPDF) instead of PHP/MySQL; page editor, flip sound, double-click
+zoom and other features added. The Pageflip5 engine files
+(pageflip5-min.js, pageflip.css, controlbar) are included unmodified.
+
+Non-commercial use only. Commercial use requires explicit permission
+from the original author.
+
+jQuery is licensed under the MIT License (jquery.org/license).
