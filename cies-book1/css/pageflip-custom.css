@@ -1,0 +1,8 @@
+#pageflip {
+	width: 100%;
+	background: #ececec;
+}
+
+body, #pageflip, #pf-stage { background: #1b2a4a; }
+
+#b-facebook, #b-pinterest, #b-twitter { display: none !important; }
